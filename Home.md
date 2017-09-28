@@ -1,3 +1,5 @@
 Welcome to the Story wiki!
 
-Index:  [Origin](https://github.com/Tornado9797/Story/wiki/Origin)  [Usage](https://github.com/Tornado9797/Story/wiki/Usage)
+Index:  
+[Origin](https://github.com/Tornado9797/Story/wiki/Origin)  
+[Usage](https://github.com/Tornado9797/Story/wiki/Usage)
