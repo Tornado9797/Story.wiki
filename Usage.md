@@ -1,0 +1,1 @@
+The only interaction with this program is through reading what's on the screen (the so called "Story"). The sentences can be swapped out with other sentences by pressing the spacebar.
